@@ -192,6 +192,44 @@
       ]
     },
     {
+      "id": "old-bee-design",
+      "name": "Old Bee Design",
+      "author": "anima",
+      "kind": "sbapack",
+      "summary": "Replaces the bee texture with the one from versions prior to 12.0. It also changes the other bee variations.",
+      "description": "Release.",
+      "categories": [
+        "texture_pack/replacement"
+      ],
+      "version": "1.0.0",
+      "gameVersions": [
+        "13.0.12"
+      ],
+      "size": 106442892,
+      "sha256": "029a41861901e70824b984e9b263d65f45aa8b987857e4a8088efe8e332e3c8a",
+      "updated": "2026-12-05",
+      "source": {
+        "kind": "external",
+        "url": "https://github.com/anima-tronic/OldBeeDesign/releases/download/launch/OldBeeDesign.sbapack"
+      },
+      "openSource": false,
+      "license": "No License",
+      "audited": {
+        "version": "1.0.0",
+        "date": "2026-12-05",
+        "by": "SBAModLoader team"
+      },
+      "changelog": "Bee textures changed to match those from versions prior to 12.0.",
+      "tags": [
+        "textures",
+        "bee"
+      ],
+      "requires": [],
+      "contains": [
+        "assets"
+      ]
+    },
+    {
       "id": "segualsba-client",
       "name": "SegualSBA Client",
       "author": "Segually",
