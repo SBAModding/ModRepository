@@ -14,7 +14,7 @@
   ],
   "size": 357011301,
   "sha256": "0768db040801eac6a6175286afc635c32b702213f6add8f44245dc3c996d0362",
-  "updated": "2026-12-9",
+  "updated": "2026-12-09",
   "source": {
     "kind": "external",
     "url": "https://github.com/anima-tronic/MossyDesert/releases/download/1.0.2/mossydesert.sbapack"
@@ -23,7 +23,7 @@
   "license": "No License",
   "audited": {
     "version": "1.0.2",
-    "date": "2026-12-9",
+    "date": "2026-12-09",
     "by": "SBAModLoader team"
   },
   "changelog": "Changes: new evil fennec texture, new texture for the menu button, new texture for the variant of the hardcore mode and more little details!",
