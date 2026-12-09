@@ -28,7 +28,7 @@
   },
   "changelog": "Changes: new evil fennec texture, new texture for the menu button, new texture for the variant of the hardcore mode and more little details!",
   "tags": [
-    "textures",
+    "textures"
   ],
   "requires": [],
   "contains": [
@@ -53,9 +53,11 @@
         "by": "SBAModLoader team"
       },
       "changelog": "An error involving the files was resolved, which had been preventing the new textures from loading.",
-      "contains": [
+            "contains": [
         "assets"
-
+      ]
+    },
+    {
       "version": "1.0.0",
       "gameVersions": [
         "13.0.8"
