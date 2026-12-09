@@ -12,7 +12,7 @@
   "gameVersions": [
     "13.0.8"
   ],
-  "size": 357011301,
+  "size": 107093749,
   "sha256": "0768db040801eac6a6175286afc635c32b702213f6add8f44245dc3c996d0362",
   "updated": "2026-12-09",
   "source": {
@@ -40,7 +40,7 @@
       "gameVersions": [
         "13.0.8"
       ],
-      "size": 106215844,
+      "size": 106496300,
       "sha256": "7cbf5b6ea00714c0ee794b87039b6198f70343f0d33012bd970860b0984b1ba9",
       "updated": "2026-11-17",
       "source": {
